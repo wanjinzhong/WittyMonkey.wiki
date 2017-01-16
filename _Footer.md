@@ -1,4 +1,4 @@
 ---
-Witty Monkey Hotel®
+Witty Monkey Hotel Management System®
 
 *Author: Neil Wan*
